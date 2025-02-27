@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE.wiki.git"> HOME</a></h1>
+<h1><a href="https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE/wiki"> HOME</a></h1>
 <h1> 🗓️ Planning </h1>
 <ul>
     <li><a href="https://www.notion.so/180da9f139ca801c98c7c26eb1e2af31?v=180da9f139ca81d08b86000c2c26c05e">요구사항 정의서</a></li>
@@ -11,26 +11,7 @@
     </summary>
     <ul>
         <li>
-            회원가입
-            <img src="src/assets/gif/회원가입.gif" height="300" width="600"/>
-        </li>
-        <br>
-        <li>
-            구글 로그인
-            <img src="src/assets/gif/카카오로그인.gif" height="300" width="600"/>
-        </li>
-        <br>
-        <li>
-            카카오톡 로그인
-            <img src="src/assets/gif/구글로그인.gif" height="300" width="600"/>
-        </li>
-        <li>
-            로그아웃
-            <img src="src/assets/gif/로그아웃.gif" height="300" width="600"/>
-        </li>
-        <li>
-            회원탈퇴
-            <img src="src/assets/gif/회원탈퇴.gif" height="300" width="600"/>
+           <a href="https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE/wiki/USER#%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8">유저디능능</a>
         </li>
     </ul>
 </details>
@@ -42,10 +23,6 @@
         <li>
             개인정보 수정
             <img src="src/assets/gif/프로필개인정보수정.gif" height="300" width="600"/>
-        </li>
-        <li>
-            프로필사진 변경
-            <img src="src/assets/gif/프로필사진변경.gif" height="300" width="600"/>
         </li>
     </ul>
 </details>
