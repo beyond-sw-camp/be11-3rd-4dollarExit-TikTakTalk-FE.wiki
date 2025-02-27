@@ -21,8 +21,7 @@
     </summary>
     <ul>
         <li>
-            개인정보 수정
-            <img src="src/assets/gif/프로필개인정보수정.gif" height="300" width="600"/>
+            <a href="https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE/wiki/USER-INFORMATION">USER-INFORMATION 기능</a>
         </li>
     </ul>
 </details>
