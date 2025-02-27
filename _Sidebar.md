@@ -11,7 +11,7 @@
     </summary>
     <ul>
         <li>
-           <a href="https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE/wiki/USER#%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8">유저디능능</a>
+           <a href="https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE/wiki/USER#%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8">유저기능</a>
         </li>
     </ul>
 </details>
