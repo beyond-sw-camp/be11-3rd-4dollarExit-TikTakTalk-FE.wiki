@@ -12,3 +12,8 @@
 
 # 회원탈퇴
 > ![회원탈퇴](https://github.com/user-attachments/assets/ac63a026-fdff-473c-9462-0bba75bbd9ca)
+
+# 관리자 회원조회, 검색, 삭제
+> ![관리자회원조회검색삭제](https://github.com/user-attachments/assets/40ab1406-2cd7-46d2-9026-164876772c19)
+
+> 
