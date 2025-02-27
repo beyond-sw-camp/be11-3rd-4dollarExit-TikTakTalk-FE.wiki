@@ -55,7 +55,7 @@
     </summary>
     <ul>
         <li>
-              <a href="https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80"></a>
+              <a href="https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80">게시판 기능</a>
         </li>
     </ul>
 </details>
