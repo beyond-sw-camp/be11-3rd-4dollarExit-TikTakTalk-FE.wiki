@@ -55,20 +55,7 @@
     </summary>
     <ul>
         <li>
-            게시글 생성
-            <img src="src/assets/gif/postList_GIF관련/CreatePost.gif" height="300" width="600"/>
-        </li>
-        <li>
-            게시글 삭제
-            <img src="src/assets/gif/postList_GIF관련/DeletePost.gif" height="300" width="600"/>
-        </li>
-        <li>
-            게시글 업데이트
-            <img src="src/assets/gif/postList_GIF관련/UpdatePost.gif" height="300" width="600"/>
-        </li>
-        <li>
-            게시글 검색
-            <img src="src/assets/gif/postList_GIF관련/Search.gif" height="300" width="600"/>
+              <a href="https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80"></a>
         </li>
     </ul>
 </details>
