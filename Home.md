@@ -1,4 +1,5 @@
-**Welcome to the be11-2nd-4dollarExit-TikTakTalk-FE wiki!**
+# Welcome to the be11-2nd-4dollarExit-TikTakTalk-FE wiki!
+### 확인하고 싶은 기능을 선택해주세요!
 
 **[USER 기능](https://github.com/beyond-sw-camp/be11-2nd-4dollarExit-TikTakTalk-FE/wiki/USER)**
 
